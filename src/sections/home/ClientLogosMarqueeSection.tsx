@@ -12,16 +12,16 @@ const DEFAULT_CLIENT_LOGOS: ClientLogoItem[] = [
     id: 'client-nova',
     name: 'NOVA',
     renderLogo: () => (
-      <div className="flex items-center gap-2 select-none group/logo py-2 transition-transform duration-200 hover:scale-105">
+      <div className="flex items-center justify-center gap-2.5 py-3 px-4 w-full">
         <svg
-          className="w-6 h-6 sm:w-7 sm:h-7 text-[#1E293B] group-hover/logo:text-[#D71920] transition-colors"
+          className="w-6 h-6 sm:w-7 sm:h-7 text-[#1E293B] shrink-0"
           viewBox="0 0 24 24"
           fill="currentColor"
           aria-hidden="true"
         >
           <polygon points="12,2 15,9 22,12 15,15 12,22 9,15 2,12 9,9" />
         </svg>
-        <span className="text-xl sm:text-2xl md:text-[25px] font-black tracking-widest text-[#1E293B] group-hover/logo:text-[#111827] font-sans">
+        <span className="text-xl sm:text-2xl md:text-[24px] font-black tracking-widest text-[#1E293B] font-sans">
           NOVA
         </span>
       </div>
@@ -31,9 +31,9 @@ const DEFAULT_CLIENT_LOGOS: ClientLogoItem[] = [
     id: 'client-skyline',
     name: 'SKYLINE',
     renderLogo: () => (
-      <div className="flex items-center gap-2.5 select-none group/logo py-2 transition-transform duration-200 hover:scale-105">
+      <div className="flex items-center justify-center gap-2.5 py-3 px-4 w-full">
         <svg
-          className="w-6 h-6 sm:w-7 sm:h-7 text-[#334155] group-hover/logo:text-[#D71920] transition-colors"
+          className="w-6 h-6 sm:w-7 sm:h-7 text-[#334155] shrink-0"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -47,7 +47,7 @@ const DEFAULT_CLIENT_LOGOS: ClientLogoItem[] = [
           <path d="M9 10l5-2v13" />
           <path d="M14 12l5-3v12" />
         </svg>
-        <span className="text-xl sm:text-2xl md:text-[25px] font-black tracking-[0.18em] text-[#334155] group-hover/logo:text-[#111827] font-sans">
+        <span className="text-xl sm:text-2xl md:text-[24px] font-black tracking-[0.18em] text-[#334155] font-sans">
           SKYLINE
         </span>
       </div>
@@ -57,9 +57,9 @@ const DEFAULT_CLIENT_LOGOS: ClientLogoItem[] = [
     id: 'client-arco',
     name: 'ARCO',
     renderLogo: () => (
-      <div className="flex items-center gap-2.5 select-none group/logo py-2 transition-transform duration-200 hover:scale-105">
+      <div className="flex items-center justify-center gap-2.5 py-3 px-4 w-full">
         <svg
-          className="w-6 h-6 sm:w-7 sm:h-7 text-[#1E293B] group-hover/logo:text-[#D71920] transition-colors"
+          className="w-6 h-6 sm:w-7 sm:h-7 text-[#1E293B] shrink-0"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -70,7 +70,7 @@ const DEFAULT_CLIENT_LOGOS: ClientLogoItem[] = [
           <path d="M4 19C4 10.716 10.716 4 19 4" />
           <path d="M9 19C9 13.477 13.477 9 19 9" />
         </svg>
-        <span className="text-xl sm:text-2xl md:text-[25px] font-black tracking-[0.16em] text-[#1E293B] group-hover/logo:text-[#111827] font-sans">
+        <span className="text-xl sm:text-2xl md:text-[24px] font-black tracking-[0.16em] text-[#1E293B] font-sans">
           ARCO
         </span>
       </div>
@@ -80,9 +80,9 @@ const DEFAULT_CLIENT_LOGOS: ClientLogoItem[] = [
     id: 'client-vista',
     name: 'VISTA',
     renderLogo: () => (
-      <div className="flex items-center gap-2 select-none group/logo py-2 transition-transform duration-200 hover:scale-105">
+      <div className="flex items-center justify-center gap-2.5 py-3 px-4 w-full">
         <svg
-          className="w-6 h-6 sm:w-7 sm:h-7 text-[#334155] group-hover/logo:text-[#D71920] transition-colors"
+          className="w-6 h-6 sm:w-7 sm:h-7 text-[#334155] shrink-0"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -94,32 +94,8 @@ const DEFAULT_CLIENT_LOGOS: ClientLogoItem[] = [
           <polygon points="3 19 9 7 15 19 3 19" />
           <polygon points="12 19 16 11 20 19 12 19" />
         </svg>
-        <span className="text-xl sm:text-2xl md:text-[25px] font-extrabold tracking-[0.24em] text-[#334155] group-hover/logo:text-[#111827] font-sans">
+        <span className="text-xl sm:text-2xl md:text-[24px] font-extrabold tracking-[0.24em] text-[#334155] font-sans">
           VISTA
-        </span>
-      </div>
-    ),
-  },
-  {
-    id: 'client-zenith',
-    name: 'ZENITH',
-    renderLogo: () => (
-      <div className="flex items-center gap-2.5 select-none group/logo py-2 transition-transform duration-200 hover:scale-105">
-        <svg
-          className="w-6 h-6 sm:w-7 sm:h-7 text-[#1E293B] group-hover/logo:text-[#D71920] transition-colors"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2.4"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          aria-hidden="true"
-        >
-          <polygon points="12 2 22 8.5 12 15 2 8.5 12 2" />
-          <polyline points="2 15.5 12 22 22 15.5" />
-        </svg>
-        <span className="text-xl sm:text-2xl md:text-[25px] font-black tracking-[0.2em] text-[#1E293B] group-hover/logo:text-[#111827] font-sans">
-          ZENITH
         </span>
       </div>
     ),
@@ -128,7 +104,7 @@ const DEFAULT_CLIENT_LOGOS: ClientLogoItem[] = [
 
 interface ClientLogosMarqueeSectionProps {
   /**
-   * Custom client logos list to replace placeholders later.
+   * Optional custom client logos list to replace placeholders.
    */
   logos?: ClientLogoItem[];
 }
@@ -136,65 +112,47 @@ interface ClientLogosMarqueeSectionProps {
 export const ClientLogosMarqueeSection: React.FC<ClientLogosMarqueeSectionProps> = ({
   logos = DEFAULT_CLIENT_LOGOS,
 }) => {
-  // Multiply the logo list to guarantee uninterrupted width coverage across any viewport
-  const duplicatedLogos = [...logos, ...logos];
-
-  const renderLogoItem = (logo: ClientLogoItem, key: string) => {
-    return (
-      <div
-        key={key}
-        className="flex items-center justify-center shrink-0 px-4 sm:px-6 opacity-75 hover:opacity-100 transition-opacity duration-200 cursor-default"
-      >
-        {logo.logoSrc ? (
-          <img
-            src={logo.logoSrc}
-            alt={logo.name}
-            className="h-7 sm:h-8 md:h-9 w-auto max-w-[150px] sm:max-w-[180px] object-contain select-none"
-            loading="lazy"
-          />
-        ) : logo.renderLogo ? (
-          logo.renderLogo()
-        ) : (
-          <span className="text-xl sm:text-2xl font-bold tracking-wider text-gray-800 font-sans">
-            {logo.name}
-          </span>
-        )}
-      </div>
-    );
-  };
-
   return (
     <section
       id="clients"
       aria-labelledby="clients-heading"
-      className="w-full bg-[#FFFFFF] pt-10 sm:pt-12 md:pt-14 pb-8 sm:pb-10 md:pb-12 border-y border-gray-100 overflow-hidden relative select-none"
+      className="w-full bg-[#FFFFFF] py-14 sm:py-16 md:py-20 border-y border-gray-100 select-none"
     >
-      {/* Section Heading */}
-      <div className="w-full max-w-[1150px] mx-auto px-4 sm:px-6 md:px-8 text-center mb-7 sm:mb-8 md:mb-10">
-        <h2
-          id="clients-heading"
-          className="text-2xl sm:text-3xl md:text-[34px] font-extrabold text-[#111827] tracking-tight leading-tight font-sans"
-        >
-          Our Successful Clients
-        </h2>
-        <div className="w-12 h-1 bg-[#D71920] rounded-xs mx-auto mt-3" aria-hidden="true" />
-      </div>
-
-      <div className="w-full marquee-gradient-mask overflow-hidden">
-        {/* Infinite Marquee Track: Half 1 + Half 2 */}
-        <div className="animate-marquee-track flex items-center gap-8 sm:gap-12 md:gap-16 lg:gap-20">
-          {/* Half 1 */}
-          <div className="flex items-center gap-8 sm:gap-12 md:gap-16 lg:gap-20 shrink-0">
-            {duplicatedLogos.map((logo, idx) => renderLogoItem(logo, `first-${logo.id}-${idx}`))}
-          </div>
-
-          {/* Half 2 (Exact duplicate for seamless looping) */}
-          <div
-            className="flex items-center gap-8 sm:gap-12 md:gap-16 lg:gap-20 shrink-0"
-            aria-hidden="true"
+      <div className="w-full max-w-[1100px] mx-auto px-4 sm:px-6 md:px-8">
+        {/* Section Heading */}
+        <div className="text-center mb-10 sm:mb-12 md:mb-14">
+          <h2
+            id="clients-heading"
+            className="text-2xl sm:text-3xl md:text-[34px] font-extrabold text-[#111827] tracking-tight leading-tight font-sans"
           >
-            {duplicatedLogos.map((logo, idx) => renderLogoItem(logo, `second-${logo.id}-${idx}`))}
-          </div>
+            Our Successful Clients
+          </h2>
+          <div className="w-12 h-1 bg-[#D71920] rounded-xs mx-auto mt-3" aria-hidden="true" />
+        </div>
+
+        {/* Static 4-Logo Layout: 4 in 1 row on Desktop, 2x2 on Tablet & Mobile */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 md:gap-12 lg:gap-16 items-center justify-items-center">
+          {logos.slice(0, 4).map(logo => (
+            <div
+              key={logo.id}
+              className="flex items-center justify-center w-full opacity-85 hover:opacity-100 transition-opacity"
+            >
+              {logo.logoSrc ? (
+                <img
+                  src={logo.logoSrc}
+                  alt={logo.name}
+                  className="h-7 sm:h-8 md:h-9 w-auto max-w-[150px] sm:max-w-[180px] object-contain select-none"
+                  loading="lazy"
+                />
+              ) : logo.renderLogo ? (
+                logo.renderLogo()
+              ) : (
+                <span className="text-xl sm:text-2xl font-bold tracking-wider text-gray-800 font-sans">
+                  {logo.name}
+                </span>
+              )}
+            </div>
+          ))}
         </div>
       </div>
     </section>
