@@ -1,0 +1,60 @@
+.google-reviews-viewport {
+  container-type: inline-size;
+  overflow: hidden;
+  width: 100%;
+  touch-action: pan-y;
+}
+
+.google-reviews-nudge {
+  width: 100%;
+  will-change: transform;
+}
+
+.google-reviews-track {
+  display: flex;
+  align-items: stretch;
+  width: max-content;
+  animation: google-reviews-marquee 42s linear infinite;
+  will-change: transform;
+}
+
+.google-reviews-viewport:hover .google-reviews-track,
+.google-reviews-viewport:focus-within .google-reviews-track,
+.google-reviews-track[data-paused='true'] {
+  animation-play-state: paused;
+}
+
+.google-review-card-slot {
+  flex: 0 0 auto;
+  width: 100cqw;
+  margin-right: 16px;
+}
+
+@media (min-width: 640px) {
+  .google-review-card-slot {
+    width: calc((100cqw - 20px) / 1.8);
+    margin-right: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .google-review-card-slot {
+    width: clamp(290px, calc((100cqw - 40px) / 2.34), 380px);
+    margin-right: 20px;
+  }
+}
+
+@keyframes google-reviews-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .google-reviews-track {
+    animation: none;
+  }
+}

@@ -5,6 +5,7 @@ import { CompanyIntroSection } from '@/sections/home/CompanyIntroSection';
 import { ClientLogosMarqueeSection } from '@/sections/home/ClientLogosMarqueeSection';
 import { VideoShowcaseSection } from '@/sections/home/VideoShowcaseSection';
 import { ServicesOverviewSection } from '@/sections/home/ServicesOverviewSection';
+import { GoogleReviewsSection } from '@/sections/home/GoogleReviewsSection';
 
 export const HomePage: React.FC = () => {
   return (
@@ -24,7 +25,10 @@ export const HomePage: React.FC = () => {
       {/* Section 4: Cinematic Video Showcase Gallery */}
       <VideoShowcaseSection />
 
-      {/* Section 5: Premium Services Section — 5 Vertical Image Cards */}
+      {/* Section 5: Google Reviews Section — Business Summary & Looping Reviews */}
+      <GoogleReviewsSection />
+
+      {/* Section 6: Premium Services Section — 5 Vertical Image Cards */}
       <ServicesOverviewSection />
     </>
   );
