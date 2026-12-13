@@ -5,6 +5,7 @@ import { AboutPage } from '@/pages/AboutPage';
 import { ProductsPage } from '@/pages/ProductsPage';
 import { ServicesPage } from '@/pages/ServicesPage';
 import { ProjectsPage } from '@/pages/ProjectsPage';
+import { ClientsPage } from '@/pages/ClientsPage';
 import { ContactPage } from '@/pages/ContactPage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 
@@ -32,6 +33,10 @@ export const router = createBrowserRouter([
       {
         path: 'projects',
         element: <ProjectsPage />,
+      },
+      {
+        path: 'clients',
+        element: <ClientsPage />,
       },
       {
         path: 'contact',
