@@ -192,9 +192,11 @@ export const Footer: React.FC = () => {
                   >
                     {siteConfig.contact.phone}
                   </a>
-                  <span className="text-xs text-white/70 block mt-0.5">
-                    Emergency: {siteConfig.contact.emergencyPhone}
-                  </span>
+                  {siteConfig.contact.emergencyPhone !== siteConfig.contact.phone && (
+                    <span className="text-xs text-white/70 block mt-0.5">
+                      Emergency: {siteConfig.contact.emergencyPhone}
+                    </span>
+                  )}
                 </div>
               </div>
 

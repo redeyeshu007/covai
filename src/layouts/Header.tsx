@@ -4,7 +4,7 @@ import { Menu, X, ChevronRight, Phone } from 'lucide-react';
 import { useScrollHeader } from '@/hooks/useScrollHeader';
 import { siteConfig } from '@/constants/siteConfig';
 import { cn } from '@/utils/cn';
-import mitsubishiLogo from '@/assets/mitsubishi-electric.png';
+import mitsubishiHeavyLogo from '@/assets/mitsubishi-heavy-industries.png';
 
 interface NavItem {
   name: string;
@@ -177,27 +177,14 @@ export const Header: React.FC = () => {
           {/* Vertical Divider / Slash */}
           <div className="h-6 sm:h-8 md:h-9 w-[1.5px] bg-gray-300 shrink-0" aria-hidden="true" />
 
-          {/* Authorized Mitsubishi Electric Dealer Lockup */}
-          <div className="flex items-center gap-1.5 sm:gap-2.5 select-none min-w-0">
-            {/* Official Mitsubishi Electric Logo (transparent background) */}
+          {/* Authorized Mitsubishi Heavy Industries Lockup */}
+          <div className="flex items-center select-none min-w-0">
             <img
-              src={mitsubishiLogo}
-              alt="Mitsubishi Electric Logo"
-              className="h-5 xs:h-6 sm:h-7 md:h-8 w-auto object-contain shrink-0"
+              src={mitsubishiHeavyLogo}
+              alt="Mitsubishi Heavy Industries"
+              className="h-5 xs:h-6 sm:h-7 md:h-8 max-w-[145px] xs:max-w-[175px] sm:max-w-none w-auto object-contain shrink-0"
               loading="eager"
             />
-
-            {/* Dealer Typography */}
-            <div className="flex flex-col text-left min-w-0">
-              <span className="text-[8px] sm:text-[10px] md:text-[11.5px] font-bold tracking-tight text-gray-700 leading-tight uppercase font-sans truncate">
-                COIMBATORE NUMBER 1
-              </span>
-              <span className="text-[9.5px] sm:text-[11.5px] md:text-[13px] font-black tracking-tight text-primary-text leading-tight uppercase font-sans truncate">
-                {/* Full name on sm+, compact on tiny screens */}
-                <span className="inline sm:hidden">MITSUBISHI DEALERS</span>
-                <span className="hidden sm:inline">MITSUBISHI ELECTRIC DEALERS</span>
-              </span>
-            </div>
           </div>
         </div>
 
@@ -279,20 +266,12 @@ export const Header: React.FC = () => {
       >
         <div className="px-5 py-5 flex flex-col justify-between min-h-full">
           {/* Top: Dealership Partnership Card on Mobile */}
-          <div className="mb-5 p-4 rounded-xl bg-gray-50 border border-gray-200/80 flex items-center gap-3">
+          <div className="mb-5 p-4 rounded-xl bg-gray-50 border border-gray-200/80 flex items-center justify-center">
             <img
-              src={mitsubishiLogo}
-              alt="Mitsubishi Electric Logo"
-              className="h-9 w-auto object-contain shrink-0"
+              src={mitsubishiHeavyLogo}
+              alt="Mitsubishi Heavy Industries"
+              className="h-8 w-auto object-contain shrink-0"
             />
-            <div className="flex flex-col text-left">
-              <span className="text-[11px] font-bold text-gray-600 uppercase tracking-wide">
-                Authorized Dealer
-              </span>
-              <span className="text-[13px] font-black text-gray-950 uppercase tracking-tight">
-                Coimbatore No. 1 Mitsubishi Electric
-              </span>
-            </div>
           </div>
 
           {/* Navigation Links */}

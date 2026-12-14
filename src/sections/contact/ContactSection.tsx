@@ -279,7 +279,7 @@ export const ContactSection: React.FC = () => {
                       name="phoneNumber"
                       value={formData.phoneNumber}
                       onChange={handleChange}
-                      placeholder="+91 98422 23844"
+                      placeholder="099421 83556"
                       className={`w-full px-4 py-3 rounded-xl border bg-white text-[#111827] text-sm focus:outline-none focus:ring-2 transition-all font-sans ${
                         errors.phoneNumber
                           ? 'border-red-400 focus:ring-red-200'
@@ -424,12 +424,14 @@ export const ContactSection: React.FC = () => {
                     >
                       {siteConfig.contact.phone}
                     </a>
-                    <a
-                      href={`tel:${cleanEmergencyPhone}`}
-                      className="text-xs text-gray-400 hover:text-white transition-colors block mt-0.5"
-                    >
-                      Emergency 24/7: {siteConfig.contact.emergencyPhone}
-                    </a>
+                    {cleanEmergencyPhone !== cleanPhone && (
+                      <a
+                        href={`tel:${cleanEmergencyPhone}`}
+                        className="text-xs text-gray-400 hover:text-white transition-colors block mt-0.5"
+                      >
+                        Emergency 24/7: {siteConfig.contact.emergencyPhone}
+                      </a>
+                    )}
                   </div>
                 </div>
 

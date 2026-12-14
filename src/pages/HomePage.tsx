@@ -4,6 +4,7 @@ import { AboutBannerSection } from '@/sections/home/AboutBannerSection';
 import { CompanyIntroSection } from '@/sections/home/CompanyIntroSection';
 import { VideoShowcaseSection } from '@/sections/home/VideoShowcaseSection';
 import { ServicesOverviewSection } from '@/sections/home/ServicesOverviewSection';
+import { ClientLogosMarqueeSection } from '@/sections/home/ClientLogosMarqueeSection';
 import { GoogleReviewsSection } from '@/sections/home/GoogleReviewsSection';
 
 export const HomePage: React.FC = () => {
@@ -26,6 +27,9 @@ export const HomePage: React.FC = () => {
 
       {/* Section 6: Premium Services Section — 5 Vertical Image Cards */}
       <ServicesOverviewSection />
+
+      {/* Section 7: Successful Clients Section — 8 Featured Logos */}
+      <ClientLogosMarqueeSection />
     </>
   );
 };
