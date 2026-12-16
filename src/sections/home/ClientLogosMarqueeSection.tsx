@@ -64,7 +64,7 @@ export const ClientLogosMarqueeSection: React.FC = () => {
           >
             Our Successful Clients
           </h2>
-          <div className="w-12 h-1 bg-[#D71920] rounded-xs mx-auto mt-3" aria-hidden="true" />
+          <div className="w-12 h-1 bg-[#033767] rounded-xs mx-auto mt-3" aria-hidden="true" />
         </div>
 
         {/* 2 Rows x 4 Columns Static Logo Grid */}
@@ -93,7 +93,7 @@ export const ClientLogosMarqueeSection: React.FC = () => {
         <div className="mt-6 sm:mt-8 flex justify-center">
           <Link
             to="/clients"
-            className="inline-flex items-center justify-center px-7 py-3.5 rounded-[8px] bg-[#D71920] hover:bg-[#B8141A] active:scale-[0.99] text-white text-sm sm:text-base font-bold tracking-wide transition-all duration-200 shadow-xs hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D71920] focus-visible:ring-offset-2"
+            className="inline-flex items-center justify-center px-7 py-3.5 rounded-[8px] bg-[#033767] hover:bg-[#02294D] active:scale-[0.99] text-white text-sm sm:text-base font-bold tracking-wide transition-all duration-200 shadow-xs hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#033767] focus-visible:ring-offset-2"
           >
             View All Clients
           </Link>

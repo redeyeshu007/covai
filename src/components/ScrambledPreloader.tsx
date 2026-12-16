@@ -100,7 +100,7 @@ export const ScrambledPreloader: React.FC<ScrambledPreloaderProps> = ({
           <ScrambledText
             className="text-6xl sm:text-8xl md:text-9xl lg:text-[10rem] font-black uppercase tracking-tight leading-none"
             color="#111827"
-            scrambleColor="#D71920"
+            scrambleColor="#0297DA"
             scrambleChars="!@#$%^&*()_+-=[]{}|;:,.<>?/~01"
             radius={140}
             duration={1.3}
@@ -123,7 +123,7 @@ export const ScrambledPreloader: React.FC<ScrambledPreloaderProps> = ({
         <div className="mt-2 sm:mt-4 md:mt-6 overflow-visible">
           <ScrambledText
             className="text-xs sm:text-sm md:text-base lg:text-lg font-bold uppercase tracking-[0.38em] sm:tracking-[0.45em]"
-            color="#D71920"
+            color="#033767"
             scrambleColor="#111827"
             scrambleChars=".:;_-+~#*&"
             radius={100}

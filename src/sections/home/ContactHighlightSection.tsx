@@ -11,7 +11,7 @@ export const ContactHighlightSection: React.FC = () => {
     >
       {/* Subtle Atmospheric Red Radial Glow */}
       <div
-        className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#D71920]/10 rounded-full blur-3xl pointer-events-none -mr-40 -mt-40"
+        className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#0297DA]/10 rounded-full blur-3xl pointer-events-none -mr-40 -mt-40"
         aria-hidden="true"
       />
 
@@ -25,7 +25,7 @@ export const ContactHighlightSection: React.FC = () => {
         </h2>
 
         {/* Red Accent Line */}
-        <div className="w-12 h-1 bg-[#D71920] rounded-xs mx-auto mt-4 mb-5" aria-hidden="true" />
+        <div className="w-12 h-1 bg-[#0297DA] rounded-xs mx-auto mt-4 mb-5" aria-hidden="true" />
 
         {/* Supporting Description */}
         <p className="text-gray-300 text-base sm:text-lg max-w-xl mx-auto leading-relaxed mb-8 sm:mb-10 font-sans">
@@ -37,7 +37,7 @@ export const ContactHighlightSection: React.FC = () => {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
             to="/contact"
-            className="inline-flex items-center justify-center gap-2.5 bg-[#D71920] hover:bg-[#B8141A] text-white font-semibold text-base px-8 py-3.5 rounded-md transition-all duration-200 shadow-lg hover:shadow-xl active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            className="inline-flex items-center justify-center gap-2.5 bg-[#033767] hover:bg-[#02294D] text-white font-semibold text-base px-8 py-3.5 rounded-md transition-all duration-200 shadow-lg hover:shadow-xl active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             <span>Contact Us</span>
             <ArrowRight className="w-4 h-4" />
@@ -47,7 +47,7 @@ export const ContactHighlightSection: React.FC = () => {
             href="tel:+919842223844"
             className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-medium text-base px-6 py-3.5 rounded-md border border-white/20 transition-all duration-200 backdrop-blur-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
-            <Phone className="w-4 h-4 text-[#D71920]" />
+            <Phone className="w-4 h-4 text-[#0297DA]" />
             <span>Call Our Team</span>
           </a>
         </div>

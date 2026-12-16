@@ -103,7 +103,7 @@ export const ExactSvgPreloader: React.FC<ExactSvgPreloaderProps> = ({
     <div
       ref={containerRef}
       className="fixed inset-0 z-50 flex items-center justify-center overflow-hidden select-none cursor-default"
-      style={{ backgroundColor: '#D71920' }}
+      style={{ backgroundColor: '#033767' }}
       onClick={handleExit}
       aria-label="Loading animation"
       role="status"

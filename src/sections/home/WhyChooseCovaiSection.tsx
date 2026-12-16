@@ -49,7 +49,7 @@ export const WhyChooseCovaiSection: React.FC = () => {
           >
             Why Choose Covai Airconditioners?
           </h2>
-          <div className="w-12 h-1 bg-[#D71920] rounded-xs mx-auto mt-3 mb-4" aria-hidden="true" />
+          <div className="w-12 h-1 bg-[#033767] rounded-xs mx-auto mt-3 mb-4" aria-hidden="true" />
           <p className="text-[#4B5563] text-base sm:text-lg leading-relaxed font-sans">
             Committed to providing dependable cooling systems, precision installation, and lasting
             customer support.
@@ -65,7 +65,7 @@ export const WhyChooseCovaiSection: React.FC = () => {
                 key={idx}
                 className="bg-[#F8FAFC] border border-gray-200/80 rounded-xl p-6 sm:p-7 flex flex-col items-start text-left shadow-xs transition-all duration-200 hover:shadow-md hover:border-gray-300"
               >
-                <div className="w-12 h-12 rounded-lg bg-[#D71920]/10 text-[#D71920] flex items-center justify-center mb-4">
+                <div className="w-12 h-12 rounded-lg bg-[#033767]/10 text-[#033767] flex items-center justify-center mb-4">
                   <Icon className="w-6 h-6 stroke-[1.8]" aria-hidden="true" />
                 </div>
                 <h3 className="text-base sm:text-[17px] font-bold text-[#111827] mb-2 font-sans">

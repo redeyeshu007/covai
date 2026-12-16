@@ -63,8 +63,7 @@ export const ContactSection: React.FC = () => {
 
   useEffect(() => {
     const serviceParam =
-      searchParams.get('service') ||
-      (location.state as { service?: string } | null)?.service;
+      searchParams.get('service') || (location.state as { service?: string } | null)?.service;
 
     if (serviceParam && SERVICE_OPTIONS.includes(serviceParam)) {
       setFormData(prev => ({
@@ -168,7 +167,10 @@ export const ContactSection: React.FC = () => {
           >
             Let's Talk Cooling Solutions.
           </h1>
-          <div className="w-12 h-1 bg-[#D71920] rounded-xs mx-auto mt-3.5 mb-4 sm:mb-5" aria-hidden="true" />
+          <div
+            className="w-12 h-1 bg-[#033767] rounded-xs mx-auto mt-3.5 mb-4 sm:mb-5"
+            aria-hidden="true"
+          />
           <p className="text-[#667085] text-base sm:text-lg leading-relaxed font-sans">
             Have questions about our air conditioning solutions? Get in touch with our team for
             product enquiries, installation and service support.
@@ -190,7 +192,7 @@ export const ContactSection: React.FC = () => {
                 <p className="text-[#667085] text-base max-w-md mb-6 leading-relaxed">
                   Thank you, <strong className="text-[#111827]">{submittedData.fullName}</strong>.
                   Your request for{' '}
-                  <span className="text-[#D71920] font-semibold">
+                  <span className="text-[#033767] font-semibold">
                     {submittedData.serviceRequired}
                   </span>{' '}
                   has been validated.
@@ -212,7 +214,7 @@ export const ContactSection: React.FC = () => {
                 <div className="flex flex-wrap items-center justify-center gap-3 w-full max-w-md">
                   <a
                     href={`tel:${cleanPhone}`}
-                    className="flex-1 inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-[#D71920] hover:bg-[#B8141A] text-white font-bold text-sm transition-colors shadow-xs"
+                    className="flex-1 inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-[#033767] hover:bg-[#02294D] text-white font-bold text-sm transition-colors shadow-xs"
                   >
                     <Phone className="w-4 h-4" />
                     <span>Call {siteConfig.contact.phone}</span>
@@ -243,7 +245,7 @@ export const ContactSection: React.FC = () => {
                     htmlFor="fullName"
                     className="block text-sm font-semibold text-[#111827] mb-1.5 font-sans"
                   >
-                    Full Name <span className="text-[#D71920]">*</span>
+                    Full Name <span className="text-[#033767]">*</span>
                   </label>
                   <input
                     type="text"
@@ -255,7 +257,7 @@ export const ContactSection: React.FC = () => {
                     className={`w-full px-4 py-3 rounded-xl border bg-white text-[#111827] text-sm focus:outline-none focus:ring-2 transition-all font-sans ${
                       errors.fullName
                         ? 'border-red-400 focus:ring-red-200'
-                        : 'border-gray-300 focus:border-[#D71920] focus:ring-[#D71920]/20'
+                        : 'border-gray-300 focus:border-[#033767] focus:ring-[#033767]/20'
                     }`}
                   />
                   {errors.fullName && (
@@ -271,7 +273,7 @@ export const ContactSection: React.FC = () => {
                       htmlFor="phoneNumber"
                       className="block text-sm font-semibold text-[#111827] mb-1.5 font-sans"
                     >
-                      Phone Number <span className="text-[#D71920]">*</span>
+                      Phone Number <span className="text-[#033767]">*</span>
                     </label>
                     <input
                       type="tel"
@@ -283,7 +285,7 @@ export const ContactSection: React.FC = () => {
                       className={`w-full px-4 py-3 rounded-xl border bg-white text-[#111827] text-sm focus:outline-none focus:ring-2 transition-all font-sans ${
                         errors.phoneNumber
                           ? 'border-red-400 focus:ring-red-200'
-                          : 'border-gray-300 focus:border-[#D71920] focus:ring-[#D71920]/20'
+                          : 'border-gray-300 focus:border-[#033767] focus:ring-[#033767]/20'
                       }`}
                     />
                     {errors.phoneNumber && (
@@ -297,7 +299,7 @@ export const ContactSection: React.FC = () => {
                       htmlFor="emailAddress"
                       className="block text-sm font-semibold text-[#111827] mb-1.5 font-sans"
                     >
-                      Email Address <span className="text-[#D71920]">*</span>
+                      Email Address <span className="text-[#033767]">*</span>
                     </label>
                     <input
                       type="email"
@@ -309,7 +311,7 @@ export const ContactSection: React.FC = () => {
                       className={`w-full px-4 py-3 rounded-xl border bg-white text-[#111827] text-sm focus:outline-none focus:ring-2 transition-all font-sans ${
                         errors.emailAddress
                           ? 'border-red-400 focus:ring-red-200'
-                          : 'border-gray-300 focus:border-[#D71920] focus:ring-[#D71920]/20'
+                          : 'border-gray-300 focus:border-[#033767] focus:ring-[#033767]/20'
                       }`}
                     />
                     {errors.emailAddress && (
@@ -324,7 +326,7 @@ export const ContactSection: React.FC = () => {
                     htmlFor="serviceRequired"
                     className="block text-sm font-semibold text-[#111827] mb-1.5 font-sans"
                   >
-                    Service Required <span className="text-[#D71920]">*</span>
+                    Service Required <span className="text-[#033767]">*</span>
                   </label>
                   <select
                     id="serviceRequired"
@@ -334,7 +336,7 @@ export const ContactSection: React.FC = () => {
                     className={`w-full px-4 py-3 rounded-xl border bg-white text-[#111827] text-sm focus:outline-none focus:ring-2 transition-all font-sans ${
                       errors.serviceRequired
                         ? 'border-red-400 focus:ring-red-200'
-                        : 'border-gray-300 focus:border-[#D71920] focus:ring-[#D71920]/20'
+                        : 'border-gray-300 focus:border-[#033767] focus:ring-[#033767]/20'
                     }`}
                   >
                     <option value="">Select a service category</option>
@@ -345,7 +347,9 @@ export const ContactSection: React.FC = () => {
                     ))}
                   </select>
                   {errors.serviceRequired && (
-                    <p className="text-xs text-red-600 mt-1 font-medium">{errors.serviceRequired}</p>
+                    <p className="text-xs text-red-600 mt-1 font-medium">
+                      {errors.serviceRequired}
+                    </p>
                   )}
                 </div>
 
@@ -355,7 +359,7 @@ export const ContactSection: React.FC = () => {
                     htmlFor="message"
                     className="block text-sm font-semibold text-[#111827] mb-1.5 font-sans"
                   >
-                    Message <span className="text-[#D71920]">*</span>
+                    Message <span className="text-[#033767]">*</span>
                   </label>
                   <textarea
                     id="message"
@@ -367,7 +371,7 @@ export const ContactSection: React.FC = () => {
                     className={`w-full px-4 py-3 rounded-xl border bg-white text-[#111827] text-sm focus:outline-none focus:ring-2 transition-all font-sans resize-y ${
                       errors.message
                         ? 'border-red-400 focus:ring-red-200'
-                        : 'border-gray-300 focus:border-[#D71920] focus:ring-[#D71920]/20'
+                        : 'border-gray-300 focus:border-[#033767] focus:ring-[#033767]/20'
                     }`}
                   />
                   {errors.message && (
@@ -379,7 +383,7 @@ export const ContactSection: React.FC = () => {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#D71920] hover:bg-[#B8141A] active:scale-[0.99] text-white font-bold text-base tracking-wide transition-all duration-200 shadow-md hover:shadow-lg disabled:opacity-70 disabled:pointer-events-none cursor-pointer"
+                  className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#033767] hover:bg-[#02294D] active:scale-[0.99] text-white font-bold text-base tracking-wide transition-all duration-200 shadow-md hover:shadow-lg disabled:opacity-70 disabled:pointer-events-none cursor-pointer"
                 >
                   {isSubmitting ? (
                     <span>Processing Enquiry...</span>
@@ -397,7 +401,7 @@ export const ContactSection: React.FC = () => {
           {/* RIGHT SIDE: Contact Information Panel */}
           <div className="lg:col-span-5 bg-[#111827] text-white rounded-2xl p-6 sm:p-8 md:p-10 flex flex-col justify-between text-left shadow-xl border border-gray-800">
             <div>
-              <span className="text-xs font-bold uppercase tracking-widest text-[#D71920] mb-2 block font-sans">
+              <span className="text-xs font-bold uppercase tracking-widest text-[#0297DA] mb-2 block font-sans">
                 DIRECT CHANNELS
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight font-sans">
@@ -411,7 +415,7 @@ export const ContactSection: React.FC = () => {
               <div className="space-y-6">
                 {/* 1. Phone */}
                 <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 rounded-xl bg-[#D71920]/15 border border-[#D71920]/30 text-[#D71920] flex items-center justify-center shrink-0">
+                  <div className="w-11 h-11 rounded-xl bg-[#0297DA]/15 border border-[#0297DA]/30 text-[#0297DA] flex items-center justify-center shrink-0">
                     <Phone className="w-5 h-5 stroke-[2.2]" />
                   </div>
                   <div>
@@ -420,7 +424,7 @@ export const ContactSection: React.FC = () => {
                     </h3>
                     <a
                       href={`tel:${cleanPhone}`}
-                      className="text-base sm:text-lg font-bold text-white hover:text-[#D71920] transition-colors block font-sans"
+                      className="text-base sm:text-lg font-bold text-white hover:text-[#0297DA] transition-colors block font-sans"
                     >
                       {siteConfig.contact.phone}
                     </a>
@@ -437,7 +441,7 @@ export const ContactSection: React.FC = () => {
 
                 {/* 2. Email */}
                 <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 rounded-xl bg-[#D71920]/15 border border-[#D71920]/30 text-[#D71920] flex items-center justify-center shrink-0">
+                  <div className="w-11 h-11 rounded-xl bg-[#0297DA]/15 border border-[#0297DA]/30 text-[#0297DA] flex items-center justify-center shrink-0">
                     <Mail className="w-5 h-5 stroke-[2.2]" />
                   </div>
                   <div>
@@ -446,7 +450,7 @@ export const ContactSection: React.FC = () => {
                     </h3>
                     <a
                       href={`mailto:${siteConfig.contact.email}`}
-                      className="text-base sm:text-lg font-bold text-white hover:text-[#D71920] transition-colors block font-sans break-all"
+                      className="text-base sm:text-lg font-bold text-white hover:text-[#0297DA] transition-colors block font-sans break-all"
                     >
                       {siteConfig.contact.email}
                     </a>
@@ -461,7 +465,7 @@ export const ContactSection: React.FC = () => {
 
                 {/* 3. Location */}
                 <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 rounded-xl bg-[#D71920]/15 border border-[#D71920]/30 text-[#D71920] flex items-center justify-center shrink-0">
+                  <div className="w-11 h-11 rounded-xl bg-[#0297DA]/15 border border-[#0297DA]/30 text-[#0297DA] flex items-center justify-center shrink-0">
                     <MapPin className="w-5 h-5 stroke-[2.2]" />
                   </div>
                   <div>
@@ -476,7 +480,7 @@ export const ContactSection: React.FC = () => {
 
                 {/* 4. Business Hours */}
                 <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 rounded-xl bg-[#D71920]/15 border border-[#D71920]/30 text-[#D71920] flex items-center justify-center shrink-0">
+                  <div className="w-11 h-11 rounded-xl bg-[#0297DA]/15 border border-[#0297DA]/30 text-[#0297DA] flex items-center justify-center shrink-0">
                     <Clock className="w-5 h-5 stroke-[2.2]" />
                   </div>
                   <div>
@@ -486,9 +490,6 @@ export const ContactSection: React.FC = () => {
                     <p className="text-sm sm:text-[15px] font-medium text-gray-200 font-sans">
                       {siteConfig.contact.workingHours}
                     </p>
-                    <span className="text-xs text-emerald-400 block mt-0.5 font-medium">
-                      Emergency Support: 24/7 Dispatch
-                    </span>
                   </div>
                 </div>
               </div>
@@ -496,7 +497,7 @@ export const ContactSection: React.FC = () => {
 
             {/* Dealership Assurance Badge */}
             <div className="mt-8 pt-6 border-t border-gray-800 flex items-center gap-3">
-              <ShieldCheck className="w-6 h-6 text-[#D71920] shrink-0" />
+              <ShieldCheck className="w-6 h-6 text-[#0297DA] shrink-0" />
               <p className="text-xs text-gray-400 leading-tight">
                 Authorized Mitsubishi Electric Sales & Service Specialist in Coimbatore.
               </p>

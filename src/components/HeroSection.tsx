@@ -86,7 +86,7 @@ export const HeroSection: React.FC = () => {
           >
             {/* Vertical Red Accent Bar */}
             <span
-              className="w-[6px] sm:w-[8px] md:w-[9px] bg-[#D71920] rounded-[2px] shrink-0 self-stretch shadow-xs"
+              className="w-[6px] sm:w-[8px] md:w-[9px] bg-[#0297DA] rounded-[2px] shrink-0 self-stretch shadow-xs"
               aria-hidden="true"
             />
 
@@ -110,23 +110,38 @@ export const HeroSection: React.FC = () => {
             {/* Half 1 */}
             <div className="flex items-center gap-8 sm:gap-10 md:gap-14 shrink-0">
               {LOOPING_SERVICES.concat(LOOPING_SERVICES).map((service, idx) => (
-                <div key={`s1-${idx}`} className="flex items-center gap-8 sm:gap-10 md:gap-14 shrink-0">
+                <div
+                  key={`s1-${idx}`}
+                  className="flex items-center gap-8 sm:gap-10 md:gap-14 shrink-0"
+                >
                   <span className="text-xs sm:text-[13px] md:text-[13.5px] font-bold tracking-[0.18em] sm:tracking-[0.22em] text-white/95 uppercase font-sans whitespace-nowrap">
                     {service}
                   </span>
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#D71920] shrink-0" aria-hidden="true" />
+                  <span
+                    className="w-1.5 h-1.5 rounded-full bg-[#0297DA] shrink-0"
+                    aria-hidden="true"
+                  />
                 </div>
               ))}
             </div>
 
             {/* Half 2 (Exact duplicate for seamless infinite loop) */}
-            <div className="flex items-center gap-8 sm:gap-10 md:gap-14 shrink-0" aria-hidden="true">
+            <div
+              className="flex items-center gap-8 sm:gap-10 md:gap-14 shrink-0"
+              aria-hidden="true"
+            >
               {LOOPING_SERVICES.concat(LOOPING_SERVICES).map((service, idx) => (
-                <div key={`s2-${idx}`} className="flex items-center gap-8 sm:gap-10 md:gap-14 shrink-0">
+                <div
+                  key={`s2-${idx}`}
+                  className="flex items-center gap-8 sm:gap-10 md:gap-14 shrink-0"
+                >
                   <span className="text-xs sm:text-[13px] md:text-[13.5px] font-bold tracking-[0.18em] sm:tracking-[0.22em] text-white/95 uppercase font-sans whitespace-nowrap">
                     {service}
                   </span>
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#D71920] shrink-0" aria-hidden="true" />
+                  <span
+                    className="w-1.5 h-1.5 rounded-full bg-[#0297DA] shrink-0"
+                    aria-hidden="true"
+                  />
                 </div>
               ))}
             </div>
@@ -154,7 +169,7 @@ export const HeroSection: React.FC = () => {
 
             {/* Small Horizontal Red Accent Underneath Heading */}
             <div
-              className={`w-[50px] h-[4px] bg-[#D71920] rounded-[2px] mx-auto mt-3 md:mt-3.5 transition-all duration-700 delay-100 ease-out ${
+              className={`w-[50px] h-[4px] bg-[#033767] rounded-[2px] mx-auto mt-3 md:mt-3.5 transition-all duration-700 delay-100 ease-out ${
                 mounted ? 'opacity-100 scale-100' : 'opacity-0 scale-75'
               }`}
               aria-hidden="true"
@@ -193,7 +208,7 @@ export const HeroSection: React.FC = () => {
                   {/* Simple Red Outline Icon */}
                   <div className="mb-3.5 sm:mb-4 flex items-center justify-center">
                     <IconComponent
-                      className="w-[30px] h-[30px] md:w-[34px] md:h-[34px] text-[#D71920] stroke-[1.8] transition-transform duration-200 group-hover:scale-105"
+                      className="w-[30px] h-[30px] md:w-[34px] md:h-[34px] text-[#033767] stroke-[1.8] transition-transform duration-200 group-hover:scale-105"
                       aria-hidden="true"
                     />
                   </div>

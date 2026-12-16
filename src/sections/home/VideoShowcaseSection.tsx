@@ -109,7 +109,7 @@ export const VideoShowcaseSection: React.FC<VideoShowcaseSectionProps> = ({
     <section
       id="video-showcase"
       aria-labelledby="how-we-work-heading"
-      className="w-full bg-[#A80F18] py-12 sm:py-16 md:py-20 relative overflow-hidden"
+      className="w-full bg-[#033767] py-12 sm:py-16 md:py-20 relative overflow-hidden"
     >
       <div className="w-full max-w-[1240px] mx-auto px-4 sm:px-6 md:px-8">
         {/* Section Heading */}
@@ -163,7 +163,7 @@ export const VideoShowcaseSection: React.FC<VideoShowcaseSectionProps> = ({
                   <button
                     type="button"
                     onClick={() => handlePlayToggle(featuredVideo)}
-                    className="pointer-events-auto w-16 h-16 sm:w-20 sm:h-20 bg-white text-[#A80F18] hover:bg-white/95 hover:scale-110 active:scale-95 rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 focus:outline-none focus-visible:ring-4 focus-visible:ring-white/80 cursor-pointer"
+                    className="pointer-events-auto w-16 h-16 sm:w-20 sm:h-20 bg-white text-[#033767] hover:bg-white/95 hover:scale-110 active:scale-95 rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 focus:outline-none focus-visible:ring-4 focus-visible:ring-white/80 cursor-pointer"
                     aria-label="Play video"
                   >
                     <Play className="w-7 h-7 sm:w-9 sm:h-9 translate-x-0.5 fill-current" />
@@ -262,7 +262,7 @@ export const VideoShowcaseSection: React.FC<VideoShowcaseSectionProps> = ({
                     <button
                       type="button"
                       onClick={() => handlePlayToggle(video)}
-                      className="pointer-events-auto w-12 h-12 sm:w-14 sm:h-14 bg-white text-[#A80F18] hover:bg-white/95 hover:scale-110 active:scale-95 rounded-full flex items-center justify-center shadow-xl transition-all duration-300 focus:outline-none focus-visible:ring-4 focus-visible:ring-white/80 cursor-pointer"
+                      className="pointer-events-auto w-12 h-12 sm:w-14 sm:h-14 bg-white text-[#033767] hover:bg-white/95 hover:scale-110 active:scale-95 rounded-full flex items-center justify-center shadow-xl transition-all duration-300 focus:outline-none focus-visible:ring-4 focus-visible:ring-white/80 cursor-pointer"
                       aria-label="Play video"
                     >
                       <Play className="w-5 h-5 sm:w-6 sm:h-6 translate-x-0.5 fill-current" />

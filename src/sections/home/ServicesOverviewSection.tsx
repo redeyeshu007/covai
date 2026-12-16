@@ -77,10 +77,10 @@ export const ServicesOverviewSection: React.FC = () => {
             </p>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 text-[15px] sm:text-base font-bold text-[#111827] hover:text-[#D71920] transition-colors mt-3.5 group"
+              className="inline-flex items-center gap-2 text-[15px] sm:text-base font-bold text-[#111827] hover:text-[#033767] transition-colors mt-3.5 group"
             >
               <span>Contact Us</span>
-              <span className="w-6 h-6 rounded-full bg-[#D71920]/10 text-[#D71920] flex items-center justify-center transition-all duration-200 group-hover:translate-x-1 group-hover:bg-[#D71920] group-hover:text-white">
+              <span className="w-6 h-6 rounded-full bg-[#033767]/10 text-[#033767] flex items-center justify-center transition-all duration-200 group-hover:translate-x-1 group-hover:bg-[#033767] group-hover:text-white">
                 <ArrowRight className="w-3.5 h-3.5 stroke-[2.4]" />
               </span>
             </Link>
@@ -120,7 +120,7 @@ export const ServicesOverviewSection: React.FC = () => {
 
                 {/* Circular Red Arrow Button */}
                 <div
-                  className="w-8 h-8 sm:w-8.5 sm:h-8.5 rounded-full bg-[#D71920] text-white flex items-center justify-center shrink-0 shadow-md transition-all duration-300 group-hover:scale-110 group-hover:bg-[#B8141A]"
+                  className="w-8 h-8 sm:w-8.5 sm:h-8.5 rounded-full bg-[#033767] text-white flex items-center justify-center shrink-0 shadow-md transition-all duration-300 group-hover:scale-110 group-hover:bg-[#0297DA]"
                   aria-hidden="true"
                 >
                   <ArrowUpRight className="w-4 h-4 stroke-[2.4] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

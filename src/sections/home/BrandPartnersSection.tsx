@@ -60,7 +60,7 @@ export const BrandPartnersSection: React.FC = () => {
           >
             Brands We Work With
           </h2>
-          <div className="w-12 h-1 bg-[#D71920] rounded-xs mx-auto mt-3 mb-4" aria-hidden="true" />
+          <div className="w-12 h-1 bg-[#033767] rounded-xs mx-auto mt-3 mb-4" aria-hidden="true" />
           <p className="text-[#4B5563] text-base sm:text-lg leading-relaxed font-sans">
             Explore the air conditioning brands and products available through Covai
             Airconditioners.
@@ -98,13 +98,13 @@ export const BrandPartnersSection: React.FC = () => {
               <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-1.5">
-                    <span className="text-xs font-bold text-[#D71920] uppercase tracking-wider font-sans">
+                    <span className="text-xs font-bold text-[#033767] uppercase tracking-wider font-sans">
                       {product.brandName}
                     </span>
-                    <ArrowUpRight className="w-4 h-4 text-gray-400 group-hover:text-[#D71920] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-200" />
+                    <ArrowUpRight className="w-4 h-4 text-gray-400 group-hover:text-[#033767] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-200" />
                   </div>
 
-                  <h3 className="text-lg sm:text-xl font-bold text-[#111827] mb-3 font-sans group-hover:text-[#D71920] transition-colors duration-200">
+                  <h3 className="text-lg sm:text-xl font-bold text-[#111827] mb-3 font-sans group-hover:text-[#033767] transition-colors duration-200">
                     {product.category}
                   </h3>
 

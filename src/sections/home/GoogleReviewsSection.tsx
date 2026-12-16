@@ -6,6 +6,7 @@ import { DEFAULT_GOOGLE_BUSINESS_SUMMARY, GOOGLE_REVIEWS_DATA } from '@/data/goo
 import { fetchGoogleReviews } from '@/services/googleReviewsService';
 import type { GoogleBusinessSummary, GoogleReviewItem } from '@/types/review';
 import { cn } from '@/utils/cn';
+import covaiMark from '@/assets/covai-mark.png';
 import './GoogleReviewsSection.css';
 
 const REVIEW_PREVIEW_CHAR_LIMIT = 145;
@@ -30,7 +31,7 @@ const ReviewCard: React.FC<ReviewCardProps> = ({
   return (
     <article
       aria-hidden={ariaHidden || undefined}
-      className="h-full min-h-[268px] sm:min-h-[280px] flex flex-col justify-between rounded-[14px] bg-[#830B13]/85 border border-white/15 hover:border-white/30 p-5 sm:p-6 transition-colors duration-200 select-none"
+      className="h-full min-h-[268px] sm:min-h-[280px] flex flex-col justify-between rounded-[14px] bg-[#022648]/85 border border-white/15 hover:border-white/30 p-5 sm:p-6 transition-colors duration-200 select-none"
     >
       <div>
         {/* Card Header: Reviewer Avatar + Name + Google Icon */}
@@ -47,7 +48,7 @@ const ReviewCard: React.FC<ReviewCardProps> = ({
             ) : (
               <div
                 className="w-11 h-11 rounded-full border border-white/20 text-white font-bold text-sm flex items-center justify-center shrink-0 tracking-wide font-sans"
-                style={{ backgroundColor: review.avatarColor || '#5C060C' }}
+                style={{ backgroundColor: review.avatarColor || '#011D38' }}
                 aria-hidden="true"
               >
                 {review.authorInitials}
@@ -329,7 +330,7 @@ export const GoogleReviewsSection: React.FC = () => {
     <section
       id="google-reviews"
       aria-labelledby="google-reviews-heading"
-      className="w-full bg-[#A80F18] text-white py-16 sm:py-20 md:py-24 border-t border-white/15 overflow-x-clip"
+      className="w-full bg-[#033767] text-white py-16 sm:py-20 md:py-24 border-t border-white/15 overflow-x-clip"
     >
       <div className="w-full max-w-[1260px] mx-auto px-4 sm:px-6 md:px-8 lg:px-10">
         {/* Top Section Heading */}
@@ -356,13 +357,13 @@ export const GoogleReviewsSection: React.FC = () => {
             <div>
               {/* A. Preserved Covai Airconditioners Logo Identity */}
               <div className="pb-5 border-b border-white/15 flex items-center gap-3.5">
-                <div
-                  className="w-14 h-14 rounded-full bg-white flex items-center justify-center shrink-0 shadow-xs select-none"
-                  aria-hidden="true"
-                >
-                  <span className="text-[26px] font-black tracking-tight text-[#D71920] leading-none font-sans">
-                    C
-                  </span>
+                <div className="w-14 h-14 rounded-full bg-white flex items-center justify-center shrink-0 shadow-xs select-none p-2">
+                  <img
+                    src={covaiMark}
+                    alt="Covai Airconditioners Logo"
+                    className="w-full h-full object-contain"
+                    loading="lazy"
+                  />
                 </div>
                 <p className="text-[17px] sm:text-[18px] font-semibold uppercase tracking-[0.04em] text-white font-sans leading-snug">
                   {summary.businessName}

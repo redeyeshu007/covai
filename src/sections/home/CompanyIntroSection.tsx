@@ -28,8 +28,8 @@ const FEATURE_CARDS: FeatureCardItem[] = [
     icon: Wrench,
     title: 'Professional Installation Care',
     description: 'Professional air conditioning installation.',
-    bgClass: 'bg-[#FFF5F5]', // Soft Coral Red tint
-    borderClass: 'border-[#FED7D7] hover:border-[#FECACA]',
+    bgClass: 'bg-[#F0F9FF]', // Soft Sky Blue tint
+    borderClass: 'border-[#BAE6FD] hover:border-[#7DD3FC]',
   },
   {
     icon: Settings,
@@ -57,7 +57,7 @@ export const CompanyIntroSection: React.FC = () => {
 
         {/* Short Red Accent Line Below Heading (approx 65px x 5px) */}
         <div
-          className="w-[65px] h-[5px] bg-[#D71920] rounded-[2px] mx-auto mt-3 mb-4.5"
+          className="w-[65px] h-[5px] bg-[#033767] rounded-[2px] mx-auto mt-3 mb-4.5"
           aria-hidden="true"
         />
 
@@ -78,7 +78,7 @@ export const CompanyIntroSection: React.FC = () => {
               >
                 {/* Red Outline Icon Container */}
                 <div className="w-12 h-12 rounded-lg bg-white border border-gray-200/80 flex items-center justify-center shrink-0 shadow-2xs group-hover:scale-105 transition-transform duration-200">
-                  <Icon className="w-6 h-6 text-[#D71920] stroke-[1.8]" aria-hidden="true" />
+                  <Icon className="w-6 h-6 text-[#033767] stroke-[1.8]" aria-hidden="true" />
                 </div>
 
                 {/* Content */}

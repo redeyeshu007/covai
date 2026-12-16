@@ -46,7 +46,7 @@ export const ExpertiseCategoriesSection: React.FC = () => {
           >
             Our Expertise
           </h2>
-          <div className="w-12 h-1 bg-[#D71920] rounded-xs mx-auto mt-3 mb-4" aria-hidden="true" />
+          <div className="w-12 h-1 bg-[#033767] rounded-xs mx-auto mt-3 mb-4" aria-hidden="true" />
           <p className="text-[#4B5563] text-base sm:text-lg leading-relaxed font-sans">
             Tailored climate systems and technical services crafted for homes, businesses, and
             commercial spaces.
@@ -73,7 +73,7 @@ export const ExpertiseCategoriesSection: React.FC = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/10 to-transparent opacity-80" />
 
                   {/* Corner Red Icon Badge */}
-                  <div className="absolute top-4 left-4 w-10 h-10 rounded-lg bg-white/95 backdrop-blur-xs text-[#D71920] flex items-center justify-center shadow-xs">
+                  <div className="absolute top-4 left-4 w-10 h-10 rounded-lg bg-white/95 backdrop-blur-xs text-[#033767] flex items-center justify-center shadow-xs">
                     <Icon className="w-5 h-5 stroke-[1.8]" aria-hidden="true" />
                   </div>
                 </div>
@@ -81,7 +81,7 @@ export const ExpertiseCategoriesSection: React.FC = () => {
                 {/* Card Content */}
                 <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between">
                   <div>
-                    <h3 className="text-xl font-bold text-[#111827] mb-2.5 font-sans group-hover:text-[#D71920] transition-colors duration-200">
+                    <h3 className="text-xl font-bold text-[#111827] mb-2.5 font-sans group-hover:text-[#033767] transition-colors duration-200">
                       {category.title}
                     </h3>
                     <p className="text-sm sm:text-[14.5px] text-[#4B5563] leading-relaxed font-sans mb-6">
@@ -91,7 +91,7 @@ export const ExpertiseCategoriesSection: React.FC = () => {
 
                   <Link
                     to="/services"
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-[#D71920] hover:text-[#B8141A] transition-colors group-hover:translate-x-1 duration-200"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-[#033767] hover:text-[#02294D] transition-colors group-hover:translate-x-1 duration-200"
                   >
                     <span>Learn More</span>
                     <ArrowRight className="w-4 h-4" />

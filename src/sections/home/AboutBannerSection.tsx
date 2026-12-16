@@ -35,7 +35,7 @@ export const AboutBannerSection: React.FC = () => {
         <div className="flex items-stretch gap-3.5 sm:gap-4 md:gap-5 max-w-3xl">
           {/* Vertical Red Accent Bar */}
           <span
-            className="w-[8px] sm:w-[9px] md:w-[10px] bg-[#D71920] rounded-[2px] shrink-0 self-stretch shadow-xs"
+            className="w-[8px] sm:w-[9px] md:w-[10px] bg-[#0297DA] rounded-[2px] shrink-0 self-stretch shadow-xs"
             aria-hidden="true"
           />
 

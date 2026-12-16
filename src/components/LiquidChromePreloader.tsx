@@ -174,11 +174,11 @@ export const LiquidChromePreloader: React.FC<LiquidChromePreloaderProps> = ({
         chrome = mix(chrome, vec3(0.06, 0.07, 0.09), (1.0 - horizon) * 0.82);
         chrome += vec3(0.88, 0.90, 0.94) * fresnel * 0.6;
 
-        // 4. Subtle, restrained industrial red reflection (#D71920) in selected specular rim areas
+        // 4. Subtle, restrained Covai navy/sky reflection (#0297DA) in selected specular rim areas
         vec3 redLightDir = normalize(vec3(0.72, -0.42, 0.55));
         float redSpecular = pow(max(0.0, dot(R, redLightDir)), 8.0);
         float redRim = pow(max(0.0, 1.0 - dot(N, V)), 4.0) * max(0.0, N.x * 0.7 - N.y * 0.45);
-        vec3 redColor = vec3(0.843, 0.098, 0.125); // #D71920
+        vec3 redColor = vec3(0.008, 0.592, 0.855); // #0297DA
         vec3 redReflection = redColor * (redSpecular * 0.38 + redRim * 0.22);
         
         chrome += redReflection;

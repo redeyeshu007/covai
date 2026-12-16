@@ -23,13 +23,13 @@ export const ClientsPage: React.FC = () => {
   const webgl2Supported = useMemo(() => checkWebGL2Support(), []);
 
   return (
-    <div className="w-full flex flex-col bg-[#A80F18] overflow-x-clip">
+    <div className="w-full flex flex-col bg-[#033767] overflow-x-clip">
       <h1 className="sr-only">Our Valued Clients</h1>
 
       {/* Interactive InfiniteMenu 3D Client Logo Sphere */}
       <section
         aria-label="Interactive Client Logo Showcase"
-        className="w-full bg-[#A80F18] text-white"
+        className="w-full bg-[#033767] text-white"
       >
         {webgl2Supported ? (
           <div className="relative w-full h-[500px] sm:h-[600px] lg:h-[680px]">
@@ -48,8 +48,8 @@ export const ClientsPage: React.FC = () => {
               intro
               showInfo
               theme="dark"
-              accentColor="#D71920"
-              backgroundColor="#A80F18"
+              accentColor="#0297DA"
+              backgroundColor="#033767"
             />
           </div>
         ) : (
@@ -59,7 +59,7 @@ export const ClientsPage: React.FC = () => {
               {clientsData.map((client, idx) => (
                 <article
                   key={client.image || idx}
-                  className="rounded-xl bg-[#830B13]/85 border border-white/15 p-4 flex flex-col items-center text-center"
+                  className="rounded-xl bg-[#022648]/85 border border-white/15 p-4 flex flex-col items-center text-center"
                 >
                   <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-xl bg-white p-2 flex items-center justify-center mb-3 overflow-hidden">
                     <img
@@ -82,7 +82,7 @@ export const ClientsPage: React.FC = () => {
                       href={client.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-[#FDE68A] hover:text-white"
+                      className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-[#7DD3FC] hover:text-white"
                     >
                       <span>Visit</span>
                       <ExternalLink className="w-3 h-3" aria-hidden="true" />

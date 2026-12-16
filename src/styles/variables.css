@@ -2,14 +2,14 @@
   /* Covai Airconditioners Approved Design System Tokens */
   --color-primary-bg: #ffffff;
   --color-primary-text: #111827;
-  --color-industrial-red: #d71920;
+  --color-industrial-red: #033767;
   --color-secondary-bg: #f1f4f7;
-  --color-steel-grey: #667085;
+  --color-steel-grey: #575c61;
   --color-accent-yellow: #f2c94c;
 
   /* Additional Semantic Tokens */
-  --color-industrial-red-hover: #b8141a;
-  --color-industrial-red-light: #fef2f2;
+  --color-industrial-red-hover: #02294d;
+  --color-industrial-red-light: #e0f2fe;
   --color-border-subtle: #e5e7eb;
   --color-border-strong: #d1d5db;
   --color-steel-grey-light: #98a2b3;

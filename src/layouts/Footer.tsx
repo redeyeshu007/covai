@@ -1,12 +1,8 @@
 import React from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
-import {
-  MapPin,
-  Phone,
-  Mail,
-  Clock,
-} from 'lucide-react';
+import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 import { siteConfig } from '@/constants/siteConfig';
+import covaiLogo from '@/assets/covai-logo.png';
 
 const QUICK_LINKS = [
   { name: 'Home', href: '/' },
@@ -61,7 +57,7 @@ export const Footer: React.FC = () => {
   return (
     <footer
       aria-label="Site Footer"
-      className="w-full bg-[#A80F18] text-white pt-16 sm:pt-20 pb-8 select-none border-t border-white/20"
+      className="w-full bg-[#033767] text-white pt-16 sm:pt-20 pb-8 select-none border-t border-white/20"
     >
       <div className="w-full max-w-[1240px] mx-auto px-4 sm:px-6 md:px-8">
         {/* Four-Column Layout on Desktop */}
@@ -71,18 +67,18 @@ export const Footer: React.FC = () => {
             <a
               href="/"
               onClick={e => handleNavClick(e, '/')}
-              className="flex flex-col items-start text-left select-none group focus:outline-none focus-visible:ring-2 focus-visible:ring-white rounded-sm"
+              className="inline-flex items-center justify-center rounded-xl bg-white px-4 py-2.5 shadow-xs select-none group focus:outline-none focus-visible:ring-2 focus-visible:ring-white transition-opacity hover:opacity-95"
               aria-label="Covai Air Conditioners Home"
             >
-              <span className="text-2xl sm:text-[26px] font-black tracking-tight text-white leading-none font-sans">
-                COVAI
-              </span>
-              <span className="text-[9.5px] sm:text-[10px] tracking-[0.24em] uppercase font-bold text-[#F5DCDD] mt-1 leading-none font-sans">
-                AIR CONDITIONERS
-              </span>
+              <img
+                src={covaiLogo}
+                alt="Covai Airconditioners"
+                className="h-14 sm:h-16 w-auto object-contain"
+                loading="lazy"
+              />
             </a>
 
-            <p className="text-[#F5DCDD] text-sm leading-relaxed max-w-sm font-sans">
+            <p className="text-[#D6ECFA] text-sm leading-relaxed max-w-sm font-sans">
               Your trusted destination for residential and commercial air conditioning solutions,
               installation and maintenance.
             </p>
@@ -93,7 +89,7 @@ export const Footer: React.FC = () => {
                 href={siteConfig.social.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-white/10 hover:bg-white text-white hover:text-[#A80F18] border border-white/20 flex items-center justify-center transition-all duration-200"
+                className="w-9 h-9 rounded-full bg-white/10 hover:bg-white text-white hover:text-[#033767] border border-white/20 flex items-center justify-center transition-all duration-200"
                 aria-label="Facebook"
               >
                 <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
@@ -105,7 +101,7 @@ export const Footer: React.FC = () => {
                 href="https://instagram.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-white/10 hover:bg-white text-white hover:text-[#A80F18] border border-white/20 flex items-center justify-center transition-all duration-200"
+                className="w-9 h-9 rounded-full bg-white/10 hover:bg-white text-white hover:text-[#033767] border border-white/20 flex items-center justify-center transition-all duration-200"
                 aria-label="Instagram"
               >
                 <svg
@@ -125,7 +121,7 @@ export const Footer: React.FC = () => {
                 href={siteConfig.social.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-white/10 hover:bg-white text-white hover:text-[#A80F18] border border-white/20 flex items-center justify-center transition-all duration-200"
+                className="w-9 h-9 rounded-full bg-white/10 hover:bg-white text-white hover:text-[#033767] border border-white/20 flex items-center justify-center transition-all duration-200"
                 aria-label="LinkedIn"
               >
                 <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
@@ -146,7 +142,7 @@ export const Footer: React.FC = () => {
                   <a
                     href={link.href}
                     onClick={e => handleNavClick(e, link.href)}
-                    className="text-[#F5DCDD] hover:text-white transition-colors duration-150 inline-block py-0.5"
+                    className="text-[#D6ECFA] hover:text-white transition-colors duration-150 inline-block py-0.5"
                   >
                     {link.name}
                   </a>
@@ -166,7 +162,7 @@ export const Footer: React.FC = () => {
                   <a
                     href={service.href}
                     onClick={e => handleNavClick(e, service.href)}
-                    className="text-[#F5DCDD] hover:text-white transition-colors duration-150 inline-block py-0.5"
+                    className="text-[#D6ECFA] hover:text-white transition-colors duration-150 inline-block py-0.5"
                   >
                     {service.name}
                   </a>
@@ -188,7 +184,7 @@ export const Footer: React.FC = () => {
                 <div>
                   <a
                     href={`tel:${cleanPhone}`}
-                    className="text-[#F5DCDD] hover:text-white font-medium transition-colors block"
+                    className="text-[#D6ECFA] hover:text-white font-medium transition-colors block"
                   >
                     {siteConfig.contact.phone}
                   </a>
@@ -205,7 +201,7 @@ export const Footer: React.FC = () => {
                 <Mail className="w-4 h-4 text-white shrink-0 mt-1" />
                 <a
                   href={`mailto:${siteConfig.contact.email}`}
-                  className="text-[#F5DCDD] hover:text-white font-medium transition-colors break-all"
+                  className="text-[#D6ECFA] hover:text-white font-medium transition-colors break-all"
                 >
                   {siteConfig.contact.email}
                 </a>
@@ -214,33 +210,31 @@ export const Footer: React.FC = () => {
               {/* Address */}
               <div className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-white shrink-0 mt-1" />
-                <p className="text-[#F5DCDD] leading-relaxed">
-                  {siteConfig.contact.address}
-                </p>
+                <p className="text-[#D6ECFA] leading-relaxed">{siteConfig.contact.address}</p>
               </div>
 
               {/* Working Hours */}
               <div className="flex items-start gap-3">
                 <Clock className="w-4 h-4 text-white shrink-0 mt-1" />
-                <p className="text-[#F5DCDD] leading-relaxed">
-                  {siteConfig.contact.workingHours}
-                </p>
+                <p className="text-[#D6ECFA] leading-relaxed">{siteConfig.contact.workingHours}</p>
               </div>
             </div>
           </div>
         </div>
 
         {/* FOOTER BOTTOM BAR */}
-        <div className="pt-6 border-t border-white/20 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-[#F5DCDD] font-sans">
+        <div className="pt-6 border-t border-white/20 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-[#D6ECFA] font-sans">
           <p className="text-center sm:text-left">
             © 2026 Covai Airconditioners. All Rights Reserved.
           </p>
           <div className="flex items-center gap-3 text-center sm:text-right">
-            <span className="text-[#F5DCDD]/90 hover:text-white transition-colors cursor-pointer">
+            <span className="text-[#D6ECFA]/90 hover:text-white transition-colors cursor-pointer">
               Privacy Policy
             </span>
-            <span className="text-white/30" aria-hidden="true">|</span>
-            <span className="text-[#F5DCDD]/90 hover:text-white transition-colors cursor-pointer">
+            <span className="text-white/30" aria-hidden="true">
+              |
+            </span>
+            <span className="text-[#D6ECFA]/90 hover:text-white transition-colors cursor-pointer">
               Terms & Conditions
             </span>
           </div>

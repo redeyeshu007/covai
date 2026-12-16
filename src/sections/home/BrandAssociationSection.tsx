@@ -17,7 +17,7 @@ export const BrandAssociationSection: React.FC = () => {
           >
             Our Brand Association
           </h2>
-          <div className="w-12 h-1 bg-[#D71920] rounded-xs mx-auto mt-3 mb-4" aria-hidden="true" />
+          <div className="w-12 h-1 bg-[#033767] rounded-xs mx-auto mt-3 mb-4" aria-hidden="true" />
           <p className="text-[#4B5563] text-base sm:text-lg leading-relaxed font-sans">
             Explore the air conditioning brand and products associated with Covai Airconditioners.
           </p>
@@ -55,7 +55,7 @@ export const BrandAssociationSection: React.FC = () => {
               {/* Verified Product Pillars */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
                 <div className="flex items-start gap-3">
-                  <Wind className="w-5 h-5 text-[#D71920] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Wind className="w-5 h-5 text-[#033767] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
                     <h4 className="text-sm font-bold text-[#111827]">Inverter Splits</h4>
                     <p className="text-xs text-gray-500 mt-0.5">High-efficiency room cooling</p>
@@ -63,7 +63,7 @@ export const BrandAssociationSection: React.FC = () => {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <Cpu className="w-5 h-5 text-[#D71920] shrink-0 mt-0.5" aria-hidden="true" />
+                  <Cpu className="w-5 h-5 text-[#033767] shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
                     <h4 className="text-sm font-bold text-[#111827]">Multi-Split Units</h4>
                     <p className="text-xs text-gray-500 mt-0.5">Zoned architectural comfort</p>
@@ -72,7 +72,7 @@ export const BrandAssociationSection: React.FC = () => {
 
                 <div className="flex items-start gap-3">
                   <ShieldCheck
-                    className="w-5 h-5 text-[#D71920] shrink-0 mt-0.5"
+                    className="w-5 h-5 text-[#033767] shrink-0 mt-0.5"
                     aria-hidden="true"
                   />
                   <div>

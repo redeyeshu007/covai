@@ -4,6 +4,7 @@ import { Menu, X, ChevronRight, Phone } from 'lucide-react';
 import { useScrollHeader } from '@/hooks/useScrollHeader';
 import { siteConfig } from '@/constants/siteConfig';
 import { cn } from '@/utils/cn';
+import covaiLogo from '@/assets/covai-logo.png';
 import mitsubishiHeavyLogo from '@/assets/mitsubishi-heavy-industries.png';
 
 interface NavItem {
@@ -163,15 +164,15 @@ export const Header: React.FC = () => {
           <Link
             to="/"
             onClick={e => handleNavClick(e, '/')}
-            className="flex flex-col items-start text-left select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-industrial-red rounded-sm py-1 transition-opacity hover:opacity-90 shrink-0 cursor-pointer"
+            className="flex items-center select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-industrial-red rounded-sm py-1 transition-opacity hover:opacity-90 shrink-0 cursor-pointer"
             aria-label="Covai Air Conditioners Home"
           >
-            <span className="text-[19px] xs:text-2xl sm:text-[26px] font-black tracking-tight text-primary-text leading-none font-sans text-left">
-              COVAI
-            </span>
-            <span className="text-[8px] xs:text-[8.5px] sm:text-[9.5px] md:text-[10px] tracking-[0.2em] sm:tracking-[0.24em] uppercase font-bold text-industrial-red mt-1 leading-none font-sans text-left">
-              AIR CONDITIONERS
-            </span>
+            <img
+              src={covaiLogo}
+              alt="Covai Airconditioners"
+              className="h-12 sm:h-14 md:h-[58px] w-auto object-contain shrink-0"
+              loading="eager"
+            />
           </Link>
 
           {/* Vertical Divider / Slash */}

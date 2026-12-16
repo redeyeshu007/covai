@@ -11,7 +11,7 @@ export const siteConfig = {
     supportEmail: 'service@covaiairconditioners.com',
     address:
       '61/5, 1st floor, NSR Rd, opposite HDFC Bank, Near Pulimaram Bus Stop, Nesavaalar Colony, Saibaba Colony, Coimbatore, Tamil Nadu 641011',
-    workingHours: 'Open · Closes 9:00 PM',
+    workingHours: 'Open: 9:00 AM – 9:00 PM',
   },
   social: {
     linkedin: 'https://linkedin.com/company/covai-airconditioners',

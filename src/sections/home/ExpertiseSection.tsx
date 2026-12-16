@@ -40,7 +40,7 @@ export const ExpertiseSection: React.FC = () => {
           >
             Our Air Conditioning Expertise
           </h2>
-          <div className="w-12 h-1 bg-[#D71920] rounded-xs mx-auto mt-3 mb-4" aria-hidden="true" />
+          <div className="w-12 h-1 bg-[#033767] rounded-xs mx-auto mt-3 mb-4" aria-hidden="true" />
           <p className="text-[#4B5563] text-base sm:text-lg leading-relaxed font-sans">
             Specialized cooling solutions tailored for precision comfort, energy efficiency, and
             reliable performance.
@@ -57,8 +57,8 @@ export const ExpertiseSection: React.FC = () => {
                 className="bg-white border border-gray-200/80 rounded-xl p-8 sm:p-9 flex flex-col items-center text-center shadow-xs transition-all duration-200 hover:shadow-md hover:border-gray-300 group"
               >
                 {/* Red Outline Icon */}
-                <div className="w-14 h-14 rounded-full bg-[#D71920]/8 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform duration-200">
-                  <Icon className="w-7 h-7 text-[#D71920] stroke-[1.8]" aria-hidden="true" />
+                <div className="w-14 h-14 rounded-full bg-[#033767]/8 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform duration-200">
+                  <Icon className="w-7 h-7 text-[#033767] stroke-[1.8]" aria-hidden="true" />
                 </div>
 
                 {/* Dark Charcoal Heading */}
