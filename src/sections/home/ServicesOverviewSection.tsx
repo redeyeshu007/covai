@@ -8,6 +8,7 @@ interface ServiceCardItem {
   serviceOption: string;
   image: string;
   alt: string;
+  objectPosition: string;
 }
 
 const SERVICE_CARDS: ServiceCardItem[] = [
@@ -15,36 +16,41 @@ const SERVICE_CARDS: ServiceCardItem[] = [
     id: 'residential-ac',
     title: 'RESIDENTIAL AIR CONDITIONING',
     serviceOption: 'Residential Air Conditioning',
-    image: '/images/services/service-residential.jpg',
-    alt: 'Residential air conditioning split systems interior',
+    image: '/assets/services/service-residential.webp',
+    alt: 'Wall-mounted residential split air conditioning unit in a modern living room',
+    objectPosition: 'object-top',
   },
   {
     id: 'commercial-ac',
     title: 'COMMERCIAL AIR CONDITIONING',
     serviceOption: 'Commercial Air Conditioning',
-    image: '/images/services/service-commercial.jpg',
-    alt: 'Commercial HVAC cassette and ducted cooling units',
+    image: '/assets/services/service-commercial.webp',
+    alt: 'Commercial ceiling cassette HVAC equipment in a modern office workspace',
+    objectPosition: 'object-top',
   },
   {
     id: 'ac-installation',
     title: 'AC INSTALLATION',
     serviceOption: 'AC Installation',
-    image: '/images/services/service-installation.webp',
-    alt: 'Professional air conditioner installation on site',
+    image: '/assets/services/service-installation.webp',
+    alt: 'Cleanly mounted indoor split AC system with insulated refrigerant piping',
+    objectPosition: 'object-top',
   },
   {
     id: 'ac-repair-service',
     title: 'AC REPAIR & SERVICE',
     serviceOption: 'AC Repair & Service',
-    image: '/images/services/service-repair.jpg',
-    alt: 'Air conditioning technician repairing an AC unit',
+    image: '/assets/services/service-repair.webp',
+    alt: 'Air conditioning unit with open service cover and HVAC diagnostic manifold gauges',
+    objectPosition: 'object-center',
   },
   {
     id: 'ac-maintenance',
     title: 'AC MAINTENANCE',
     serviceOption: 'AC Maintenance',
-    image: '/images/services/service-maintenance.jpg',
-    alt: 'Certified technician performing AC maintenance and filter cleaning',
+    image: '/assets/services/service-maintenance.webp',
+    alt: 'Preventive AC maintenance showcasing outdoor unit, cleaned air filters, and service tools',
+    objectPosition: 'object-center',
   },
 ];
 
@@ -101,7 +107,7 @@ export const ServicesOverviewSection: React.FC = () => {
               <img
                 src={card.image}
                 alt={card.alt}
-                className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-108"
+                className={`w-full h-full object-cover ${card.objectPosition} transition-transform duration-700 ease-out group-hover:scale-108`}
                 loading="lazy"
               />
 

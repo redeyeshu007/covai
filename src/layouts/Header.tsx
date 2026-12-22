@@ -5,7 +5,6 @@ import { useScrollHeader } from '@/hooks/useScrollHeader';
 import { siteConfig } from '@/constants/siteConfig';
 import { cn } from '@/utils/cn';
 import covaiLogo from '@/assets/covai-logo.png';
-import mitsubishiHeavyLogo from '@/assets/mitsubishi-heavy-industries.png';
 
 interface NavItem {
   name: string;
@@ -159,8 +158,8 @@ export const Header: React.FC = () => {
       )}
     >
       <div className="w-full h-full px-3.5 sm:px-6 md:px-8 lg:px-12 flex items-center justify-between gap-2 sm:gap-4">
-        {/* Left Side: Brand Logo + Authorized Dealer Lockup */}
-        <div className="flex items-center gap-2 sm:gap-3.5 md:gap-5 min-w-0">
+        {/* Left Side: Covai Airconditioners Logo */}
+        <div className="flex items-center shrink-0">
           <Link
             to="/"
             onClick={e => handleNavClick(e, '/')}
@@ -174,19 +173,6 @@ export const Header: React.FC = () => {
               loading="eager"
             />
           </Link>
-
-          {/* Vertical Divider / Slash */}
-          <div className="h-6 sm:h-8 md:h-9 w-[1.5px] bg-gray-300 shrink-0" aria-hidden="true" />
-
-          {/* Authorized Mitsubishi Heavy Industries Lockup */}
-          <div className="flex items-center select-none min-w-0">
-            <img
-              src={mitsubishiHeavyLogo}
-              alt="Mitsubishi Heavy Industries"
-              className="h-5 xs:h-6 sm:h-7 md:h-8 max-w-[145px] xs:max-w-[175px] sm:max-w-none w-auto object-contain shrink-0"
-              loading="eager"
-            />
-          </div>
         </div>
 
         {/* Center: Desktop Navigation Links */}
@@ -266,15 +252,6 @@ export const Header: React.FC = () => {
         )}
       >
         <div className="px-5 py-5 flex flex-col justify-between min-h-full">
-          {/* Top: Dealership Partnership Card on Mobile */}
-          <div className="mb-5 p-4 rounded-xl bg-gray-50 border border-gray-200/80 flex items-center justify-center">
-            <img
-              src={mitsubishiHeavyLogo}
-              alt="Mitsubishi Heavy Industries"
-              className="h-8 w-auto object-contain shrink-0"
-            />
-          </div>
-
           {/* Navigation Links */}
           <nav className="flex flex-col space-y-1.5" aria-label="Mobile Navigation">
             {NAVBAR_LINKS.map(item => {
