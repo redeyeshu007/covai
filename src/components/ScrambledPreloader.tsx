@@ -110,7 +110,7 @@ export const ScrambledPreloader: React.FC<ScrambledPreloaderProps> = ({
             intro={true}
             style={{
               fontFamily:
-                '"Inter", "Montserrat", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+                '"Montserrat", "Satoshi", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
               letterSpacing: '0.08em',
               fontWeight: 900,
             }}
@@ -134,7 +134,7 @@ export const ScrambledPreloader: React.FC<ScrambledPreloaderProps> = ({
             intro={true}
             style={{
               fontFamily:
-                '"Inter", "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+                '"Satoshi", "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
               letterSpacing: '0.42em',
               fontWeight: 700,
             }}

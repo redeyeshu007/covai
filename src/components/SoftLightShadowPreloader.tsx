@@ -190,7 +190,7 @@ export const SoftLightShadowPreloader: React.FC<SoftLightShadowPreloaderProps> =
             className="text-5xl sm:text-7xl md:text-8xl lg:text-[6.5rem] font-black uppercase text-center leading-none tracking-[0.14em] sm:tracking-[0.18em]"
             style={{
               fontFamily:
-                '"Inter", "Montserrat", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+                '"Montserrat", "Satoshi", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
               color: '#FFFFFF',
               /* Natural White-on-White Embossed Surface Relief */
               textShadow: `
@@ -217,7 +217,7 @@ export const SoftLightShadowPreloader: React.FC<SoftLightShadowPreloaderProps> =
             className="absolute inset-0 pointer-events-none text-5xl sm:text-7xl md:text-8xl lg:text-[6.5rem] font-black uppercase text-center leading-none tracking-[0.14em] sm:tracking-[0.18em] opacity-0"
             style={{
               fontFamily:
-                '"Inter", "Montserrat", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+                '"Montserrat", "Satoshi", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
               background: `
                 linear-gradient(
                   112deg,
@@ -249,7 +249,7 @@ export const SoftLightShadowPreloader: React.FC<SoftLightShadowPreloaderProps> =
           className="mt-3 sm:mt-4 md:mt-5 text-center font-semibold uppercase text-[10px] sm:text-xs md:text-sm tracking-[0.34em] sm:tracking-[0.42em] select-none opacity-0"
           style={{
             fontFamily:
-              '"Inter", "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+              '"Satoshi", "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
             color: '#414141',
             letterSpacing: '0.38em',
             willChange: 'transform, opacity',

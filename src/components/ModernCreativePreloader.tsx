@@ -387,7 +387,7 @@ export const ModernCreativePreloader: React.FC<ModernCreativePreloaderProps> = (
             className="flex items-center text-5xl sm:text-7xl md:text-8xl lg:text-[6.8rem] font-black uppercase leading-none tracking-[0.12em] sm:tracking-[0.16em]"
             style={{
               fontFamily:
-                '"Inter", "Montserrat", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+                '"Montserrat", "Satoshi", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
               color: '#111827',
               textShadow: '0 4px 18px rgba(17, 24, 39, 0.08), 0 1px 3px rgba(17, 24, 39, 0.06)',
             }}
@@ -428,7 +428,7 @@ export const ModernCreativePreloader: React.FC<ModernCreativePreloaderProps> = (
           className="mt-3 sm:mt-4 md:mt-5 text-center font-semibold uppercase text-[10px] sm:text-xs md:text-sm tracking-[0.36em] sm:tracking-[0.44em] opacity-0 will-change-transform select-none"
           style={{
             fontFamily:
-              '"Inter", "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+              '"Satoshi", "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
             color: '#4B5563',
             letterSpacing: '0.4em',
           }}

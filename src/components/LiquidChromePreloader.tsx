@@ -285,7 +285,7 @@ export const LiquidChromePreloader: React.FC<LiquidChromePreloaderProps> = ({
       offCtx.save();
       offCtx.textAlign = 'center';
       offCtx.textBaseline = 'middle';
-      offCtx.font = `900 ${fontSize}px "Inter", "Montserrat", "Segoe UI", system-ui, sans-serif`;
+      offCtx.font = `900 ${fontSize}px "Montserrat", "Satoshi", "Segoe UI", system-ui, sans-serif`;
       offCtx.letterSpacing = '24px';
       offCtx.filter = 'blur(18px)';
       offCtx.fillStyle = '#00FF00';
@@ -296,7 +296,7 @@ export const LiquidChromePreloader: React.FC<LiquidChromePreloaderProps> = ({
       offCtx.save();
       offCtx.textAlign = 'center';
       offCtx.textBaseline = 'middle';
-      offCtx.font = `900 ${fontSize}px "Inter", "Montserrat", "Segoe UI", system-ui, sans-serif`;
+      offCtx.font = `900 ${fontSize}px "Montserrat", "Satoshi", "Segoe UI", system-ui, sans-serif`;
       offCtx.letterSpacing = '24px';
       offCtx.fillStyle = '#FF0000';
       offCtx.fillText(text, w / 2, h * 0.46);
@@ -544,7 +544,7 @@ export const LiquidChromePreloader: React.FC<LiquidChromePreloaderProps> = ({
               className="block font-semibold uppercase tracking-[0.32em] sm:tracking-[0.38em] text-[10px] sm:text-xs md:text-sm text-[#2B2F38]"
               style={{
                 fontFamily:
-                  '"Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+                  '"Satoshi", "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
                 letterSpacing: '0.36em',
                 color: '#2B2F38',
               }}
